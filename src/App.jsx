@@ -26,7 +26,7 @@ const App = () => {
         <Route path="/apply/:slug" element={<Apply />} />
         <Route path="/apply/job" element={<Apply />} />
         <Route path="/apply" element={<Apply />} />
-<Route path="/apply/:slug" element={<Apply />} />
+        <Route path="/apply/:slug" element={<Apply />} />
         <Route path="/apply/get-services" element={<ServicesRequest />} />
         <Route path="/services-request" element={<ServicesRequest />} />
         <Route path="/team" element={<Team />} />
@@ -34,6 +34,7 @@ const App = () => {
         <Route path="/contact" element={<ContactUs />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <Route path="*" element={<NotFound />} />
       <Footer />
       <WhatsAppButton />
     </>
