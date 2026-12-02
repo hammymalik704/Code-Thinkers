@@ -58,8 +58,10 @@ const applyLinks = [
   { label: "Careers", text: "Join our team of expert developers and designers.", to: "/apply/careers" },
 ];
 
+const requestTo = "/apply/project-training#training-form";
+
 const Navbar = () => {
-  const { pathname } = useLocation();
+  const { pathname, hash } = useLocation();
   const [hovered, setHovered] = useState(false);
   const [open, setOpen] = useState(null);
   const [scrolled, setScrolled] = useState(false);
@@ -75,12 +77,19 @@ const Navbar = () => {
   }, []);
 
   useEffect(() => {
-    window.scrollTo(0, 0);
     setOpen(null);
     setHovered(false);
     setMobileOpen(false);
     setMobileSection(null);
-  }, [pathname]);
+
+    if (hash) {
+      const t = setTimeout(() => {
+        document.getElementById(hash.slice(1))?.scrollIntoView({ behavior: "smooth" });
+      }, 150);
+      return () => clearTimeout(t);
+    }
+    window.scrollTo(0, 0);
+  }, [pathname, hash]);
 
   useEffect(() => {
     document.body.style.overflow = mobileOpen ? "hidden" : "";
@@ -218,7 +227,7 @@ const Navbar = () => {
 
         <div className="flex items-center gap-3">
           <Link
-            to="/apply/get-services"
+            to={requestTo}
             onMouseEnter={() => setHovered(false)}
             onMouseLeave={() => setHovered(true)}
             className={`hidden h-[46px] items-center rounded-2xl border bg-white px-[22px] text-[15px] font-semibold text-[#0a0a23] transition-all duration-300 hover:border-amber-500 hover:bg-amber-500 hover:text-white lg:flex xl:px-[27px] ${
@@ -411,7 +420,7 @@ const Navbar = () => {
         })}
 
         <Link
-          to="/apply/get-services"
+          to={requestTo}
           className="mt-6 flex h-[52px] items-center justify-center rounded-2xl bg-amber-500 text-[17px] font-bold text-[#0a0a23]"
         >
           Services Request

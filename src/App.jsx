@@ -11,6 +11,7 @@ import ServicesRequest from "./components/mainpages/servicesrequest";
 import Team from "./components/mainpages/team";
 import Blog from "./components/mainpages/blog";
 import ContactUs from "./components/mainpages/contactus";
+import NotFound from "./components/mainpages/notfound";
 
 const App = () => {
   return (
@@ -33,8 +34,8 @@ const App = () => {
         <Route path="/blog" element={<Blog />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="*" element={<Navigate to="/" replace />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
-      <Route path="*" element={<NotFound />} />
       <Footer />
       <WhatsAppButton />
     </>
