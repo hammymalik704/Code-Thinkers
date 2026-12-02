@@ -18,7 +18,7 @@ const TeamHero = () => {
         playsInline
         className="absolute inset-0 h-full w-full object-cover"
       >
-        <source src="/videos/team-hero.mp4" type="video/mp4" />
+        <source src="/videos/video.mp4" type="video/mp4" />
       </video>
       <div className="absolute inset-0 bg-gradient-to-r from-[#03031a]/70 via-[#03031a]/20 to-transparent" />
 
