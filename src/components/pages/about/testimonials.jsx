@@ -3,13 +3,14 @@ import { FiChevronLeft, FiChevronRight, FiCheck } from "react-icons/fi";
 import { FaStar } from "react-icons/fa";
 import { LuSparkles, LuQuote, LuBuilding2, LuShieldCheck } from "react-icons/lu";
 
+// Paste any image link in `avatar` (full https:// URL, or a path like "/images/me.webp")
 const testimonials = [
   {
     name: "Michael Chen",
     role: "Lead Architect",
     company: "CloudNative",
     tag: "Serverless Cloud Migration",
-    avatar: "michael.webp",
+    avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
     quote:
       "Their expertise in Kubernetes and AWS serverless architecture helped us reduce our cloud spend by 35% while improving system reliability and deployment times.",
   },
@@ -18,7 +19,7 @@ const testimonials = [
     role: "Head of Digital",
     company: "RetailEdge",
     tag: "Headless E-Commerce",
-    avatar: "sarah.webp",
+    avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
     quote:
       "The headless Shopify Plus storefront they built for us is lightning fast. Our conversion rates jumped 22% in the first month post launch. Absolute professionals.",
   },
@@ -27,7 +28,7 @@ const testimonials = [
     role: "Chief Technology Officer",
     company: "FinTech ScaleUp",
     tag: "Payment Microservices",
-    avatar: "david.webp",
+    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
     quote:
       "Code's Thinker delivered our payment processing microservices three weeks ahead of schedule. The code quality, architectural decisions, and communication were exceptional.",
   },
@@ -36,7 +37,7 @@ const testimonials = [
     role: "VP of Engineering",
     company: "HealthTech Systems",
     tag: "HIPAA SaaS Platform",
-    avatar: "elena.webp",
+    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop&crop=face",
     quote:
       "From UX wireframes to deployment, Code's Thinker executed our HIPAA-compliant SaaS platform flawlessly. Their attention to security and scalability was highly impressive.",
   },
@@ -48,7 +49,7 @@ const stats = [
   { icon: LuShieldCheck, value: "98%", label: "CLIENT RETENTION RATE" },
 ];
 
-const Avatar = ({ name, file }) => {
+const Avatar = ({ name, src }) => {
   const [failed, setFailed] = useState(false);
   const initials = name
     .split(" ")
@@ -57,14 +58,16 @@ const Avatar = ({ name, file }) => {
 
   return (
     <div className="relative h-[49px] w-[49px] shrink-0">
-      {failed ? (
+      {failed || !src ? (
         <div className="flex h-full w-full items-center justify-center rounded-full border-2 border-white bg-[#0c0b2a] text-[16px] font-bold text-white shadow-md">
           {initials}
         </div>
       ) : (
         <img
-          src={`/images/avatars/${file}`}
+          src={src}
           alt={name}
+          loading="lazy"
+          referrerPolicy="no-referrer"
           onError={() => setFailed(true)}
           className="h-full w-full rounded-full border-2 border-white object-cover shadow-md"
         />
@@ -201,7 +204,7 @@ const Testimonials = () => {
                 <p className="mt-[19px] text-[17px] leading-[27px] text-gray-600">{`"${t.quote}"`}</p>
 
                 <div className="mt-auto flex items-center gap-[15px] border-t border-gray-100 pt-[22px]">
-                  <Avatar name={t.name} file={t.avatar} />
+                  <Avatar name={t.name} src={t.avatar} />
                   <div>
                     <p className="text-[18px] font-bold leading-tight text-[#0a0a23]">{t.name}</p>
                     <p className="mt-0.5 text-[14.5px] text-gray-500">
