@@ -53,7 +53,7 @@ const hero = () => {
     <>
       <section className="relative h-[100svh] min-h-[560px] w-full overflow-hidden bg-[#03031c] lg:h-[100vh] lg:min-h-0">
         <video
-          src="/public/videos/video.mp4"
+          src="/videos/video.mp4"
           autoPlay
           muted
           loop

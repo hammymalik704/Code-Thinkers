@@ -49,7 +49,7 @@ const members = [
     name: "James Thornton",
     role: "DevOps Engineer",
     country: "Manchester, UK",
-    photo: "/images/james.jpg",
+    photo: "https://i.pinimg.com/1200x/6b/94/30/6b9430c1c6b6041e8008f301e813028a.jpg",
     text: "DevOps Engineer focused on CI/CD pipelines, cloud infrastructure, and reliable deployments. Builds secure, automated environments that keep products fast and stable.",
     skills: ["AWS", "Docker", "Kubernetes", "CI/CD"],
   },
@@ -65,7 +65,7 @@ const members = [
     name: "Alicia Hartley",
     role: "AI Automation Expert",
     country: "Manchester, UK",
-    photo: "/images/girl.jpg",
+    photo: "https://i.pinimg.com/736x/1c/88/70/1c887069fec338e0ff5285bd5cbe7511.jpg",
     text: "AI Automation Expert building intelligent workflows that remove repetitive work and speed up operations. Combines AI tools, integrations, and automation platforms to deliver results.",
     skills: ["AI Automation", "Python", "n8n", "Zapier"],
   },
@@ -250,13 +250,13 @@ const TalentCard = ({ m, col, seen, onOpen }) => {
   return (
     <div
       style={{ animationDelay: `${col * 120}ms` }}
-      className={`self-start ${fromX[col]} ${seen ? "animate-[cardemit_0.9s_ease-out_both]" : "opacity-0"}`}
+      className={`h-full ${fromX[col]} ${seen ? "animate-[cardemit_0.9s_ease-out_both]" : "opacity-0"}`}
     >
       <div
         onClick={() => onOpen(m)}
-        className="group cursor-pointer overflow-hidden rounded-[28px] bg-white shadow-[0_10px_40px_rgba(10,10,35,0.07)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_28px_60px_rgba(10,10,35,0.14)]"
+        className="group flex h-full cursor-pointer flex-col overflow-hidden rounded-[28px] bg-white shadow-[0_10px_40px_rgba(10,10,35,0.07)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_28px_60px_rgba(10,10,35,0.14)]"
       >
-        <div className="relative h-[357px] overflow-hidden">
+        <div className="relative h-[357px] shrink-0 overflow-hidden">
           <CardPhoto m={m} />
           <div className="absolute inset-0 bg-gradient-to-t from-[#05051a]/80 via-transparent to-[#05051a]/10" />
           <Line pos="top-0" />
@@ -267,7 +267,7 @@ const TalentCard = ({ m, col, seen, onOpen }) => {
           </span>
         </div>
 
-        <div className="px-6 pb-6 pt-6 sm:px-[32px] sm:pb-[32px] sm:pt-[28px]">
+        <div className="flex flex-1 flex-col px-6 pb-6 pt-6 sm:px-[32px] sm:pb-[32px] sm:pt-[28px]">
           <h3 className="text-[30px] font-bold leading-tight tracking-tight text-[#05051a]">
             {m.name}
           </h3>
@@ -301,7 +301,7 @@ const TalentCard = ({ m, col, seen, onOpen }) => {
             <LuAward size={15} className="text-[#0a0a23]" />
             Key Milestones
           </p>
-          <div className="min-h-[62px]" />
+          <div className="min-h-[62px] flex-1" />
 
           <div className="flex items-center justify-between border-t border-gray-100 pt-[24px]">
             <div className="flex gap-[11px]">
@@ -360,7 +360,10 @@ const TalentRow = ({ items, onOpen }) => {
   }, []);
 
   return (
-    <div ref={ref} className="grid grid-cols-1 gap-y-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-[47px] lg:gap-y-0">
+    <div
+      ref={ref}
+      className="grid grid-cols-1 gap-y-10 md:grid-cols-2 lg:grid-cols-3 lg:gap-x-[47px] lg:gap-y-0"
+    >
       {items.map((m, c) => (
         <TalentCard key={m.name} m={m} col={c} seen={seen} onOpen={onOpen} />
       ))}
