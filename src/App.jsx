@@ -25,7 +25,8 @@ const App = () => {
         <Route path="/apply" element={<Apply />} />
         <Route path="/apply/:slug" element={<Apply />} />
         <Route path="/apply/job" element={<Apply />} />
-        <Route path="/apply/internship" element={<Apply />} />
+        <Route path="/apply" element={<Apply />} />
+<Route path="/apply/:slug" element={<Apply />} />
         <Route path="/apply/get-services" element={<ServicesRequest />} />
         <Route path="/services-request" element={<ServicesRequest />} />
         <Route path="/team" element={<Team />} />

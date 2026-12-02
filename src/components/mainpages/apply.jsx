@@ -1,14 +1,14 @@
 import { useParams, Link } from "react-router-dom";
 import ProjectTraining from "./projecttraining";
+import Internship from "./internship";
+import Careers from "./careers";
 import ApplyRequest from "./applyrequest";
-// import Internship from "./internship";
-// import Careers from "./careers";
 
 const pages = {
   "project-training": ProjectTraining,
+  internship: Internship,
+  careers: Careers,
   "get-services": ApplyRequest,
-  // internship: Internship,
-  // careers: Careers,
 };
 
 const titleFromSlug = (slug = "") =>
