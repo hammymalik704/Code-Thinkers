@@ -5,8 +5,6 @@ const tabs = ["All", "Website Development", "App", "WordPress", "Shopify", "UI/U
 
 const labels = ["Home Page", "Key Features", "Dashboard", "Contact"];
 
-const shots = (slug) => [1, 2, 3, 4].map((n) => `/images/projects/${slug}-${n}.webp`);
-
 const projects = [
   {
     id: 1,

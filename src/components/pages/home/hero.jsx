@@ -38,9 +38,8 @@ const cards = [
   },
 ];
 
-const hero = () => {
+const Hero = () => {
   const [current, setCurrent] = useState(0);
-  const [active, setActive] = useState(0);
 
   useEffect(() => {
     const timer = setInterval(() => {
@@ -140,4 +139,4 @@ const hero = () => {
   );
 };
 
-export default hero;
+export default Hero;

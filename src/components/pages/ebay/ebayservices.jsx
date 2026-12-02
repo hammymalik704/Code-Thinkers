@@ -97,7 +97,7 @@ const EbayServices = () => {
               </p>
 
               <Link
-                to="/services-request"
+                to="/apply/get-services"
                 className="relative mt-auto inline-flex items-center gap-[6px] pt-[18px] text-[15px] font-bold text-orange-600 opacity-100 transition-opacity duration-500 lg:opacity-0 lg:group-hover:opacity-100"
               >
                 Learn more

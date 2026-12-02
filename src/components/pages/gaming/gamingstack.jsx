@@ -77,7 +77,7 @@ const GamingStack = () => {
 
             <div className="flex flex-col items-stretch gap-[14px] lg:items-center">
               <Link
-                to="/services-request"
+                to="/apply/get-services"
                 className="flex h-[48px] items-center justify-center rounded-full bg-amber-500 px-[28px] text-[16px] font-bold text-[#0a0a23] transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400 hover:shadow-[0_14px_34px_rgba(245,158,11,0.4)] sm:h-[52px] sm:text-[18px] lg:w-[240px]"
               >
                 Start Your Project

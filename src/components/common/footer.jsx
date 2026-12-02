@@ -2,19 +2,19 @@ import { Link } from "react-router-dom";
 import { FaFacebookF, FaInstagram, FaLinkedinIn, FaPhoneAlt, FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 
 const services = [
-  { label: "Software Development", to: "/services" },
-  { label: "Web Development", to: "/services" },
-  { label: "Mobile Apps", to: "/services" },
-  { label: "Cyber Security", to: "/services" },
-  { label: "UI/UX Design", to: "/services" },
+  { label: "Software Development", to: "/services/software" },
+  { label: "Web Development", to: "/services/web" },
+  { label: "Mobile Apps", to: "/services/mobile" },
+  { label: "Cyber Security", to: "/services/cyber-security" },
+  { label: "UI/UX Design", to: "/services/ui-ux" },
 ];
 
 const quickLinks = [
   { label: "About Us", to: "/about" },
   { label: "Our Team", to: "/team" },
   { label: "Latest Blogs", to: "/blogs" },
-  { label: "Careers (We're Hiring!)", to: "/apply" },
-  { label: "Apply for Internship", to: "/apply" },
+  { label: "Careers (We're Hiring!)", to: "/apply/careers" },
+  { label: "Apply for Internship", to: "/apply/internship" },
   { label: "Contact Us", to: "/contact" },
 ];
 

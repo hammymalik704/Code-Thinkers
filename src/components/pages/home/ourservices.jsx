@@ -1,6 +1,43 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
-import * as Si from "react-icons/si";
+import {
+  SiAndroid,
+  SiAngular,
+  SiDart,
+  SiDjango,
+  SiDocker,
+  SiFastapi,
+  SiFirebase,
+  SiFirefox,
+  SiFirefoxbrowser,
+  SiFlutter,
+  SiGithub,
+  SiGooglechrome,
+  SiGooglecloud,
+  SiHtml5,
+  SiJavascript,
+  SiJenkins,
+  SiKeras,
+  SiKotlin,
+  SiKubernetes,
+  SiLaravel,
+  SiLinux,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiNumpy,
+  SiPandas,
+  SiPostgresql,
+  SiPython,
+  SiPytorch,
+  SiReact,
+  SiScikitlearn,
+  SiSwift,
+  SiTensorflow,
+  SiTerraform,
+  SiTypescript,
+  SiVuedotjs,
+  SiWebpack,
+} from "react-icons/si";
 import { FiCheckCircle } from "react-icons/fi";
 import {
   LuSparkles,
@@ -61,7 +98,6 @@ const services = [
     techs: [
       ["SiTerraform", "#7B42BC"],
       ["SiJenkins", "#D24939"],
-      ["SiAmazonaws", "#FF9900"],
       ["SiGithub", "#181717"],
       ["SiLinux", "#000000"],
       ["SiDocker", "#2496ED"],
@@ -75,11 +111,9 @@ const services = [
     text: "Scalable, secure, and cost-optimized cloud solutions for modern enterprises.",
     steps: ["Cloud Strategy", "Architecture Design", "Migration & Optimization"],
     techs: [
-      ["SiMicrosoftazure", "#0078D4"],
       ["SiKubernetes", "#326CE5"],
       ["SiTerraform", "#7B42BC"],
       ["SiDocker", "#2496ED"],
-      ["SiAmazonaws", "#FF9900"],
       ["SiGooglecloud", "#4285F4"],
     ],
   },
@@ -124,7 +158,6 @@ const services = [
       ["SiPytorch", "#EE4C2C"],
       ["SiTensorflow", "#FF6F00"],
       ["SiKeras", "#D00000"],
-      ["SiOpenai", "#10A37F"],
       ["SiFastapi", "#009688"],
       ["SiPython", "#3776AB"],
     ],
@@ -138,10 +171,49 @@ const stats = [
   { icon: LuClock, value: "24/7", label: "SUPPORT AVAILABLE" },
 ];
 
+const siIcons = {
+  SiAndroid,
+  SiAngular,
+  SiDart,
+  SiDjango,
+  SiDocker,
+  SiFastapi,
+  SiFirebase,
+  SiFirefox,
+  SiFirefoxbrowser,
+  SiFlutter,
+  SiGithub,
+  SiGooglechrome,
+  SiGooglecloud,
+  SiHtml5,
+  SiJavascript,
+  SiJenkins,
+  SiKeras,
+  SiKotlin,
+  SiKubernetes,
+  SiLaravel,
+  SiLinux,
+  SiNextdotjs,
+  SiNodedotjs,
+  SiNumpy,
+  SiPandas,
+  SiPostgresql,
+  SiPython,
+  SiPytorch,
+  SiReact,
+  SiScikitlearn,
+  SiSwift,
+  SiTensorflow,
+  SiTerraform,
+  SiTypescript,
+  SiVuedotjs,
+  SiWebpack,
+};
+
 const resolve = (name) =>
   name
     .split("|")
-    .map((n) => Si[n])
+    .map((n) => siIcons[n])
     .find(Boolean);
 
 const TechRow = ({ techs }) => {

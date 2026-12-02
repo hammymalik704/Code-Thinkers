@@ -9,7 +9,7 @@ const slides = [
     title: "Building Software That Scales",
     text: "We deliver high quality, scalable software solutions tailored to your unique business needs and challenges.",
     image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop",
-    primary: { label: "Start Your Project", to: "/services-request" },
+    primary: { label: "Start Your Project", to: "/apply/get-services" },
     secondary: { label: "View Our Work", to: "/projects" },
   },
   {

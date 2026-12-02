@@ -40,7 +40,7 @@ const ShopifyHero = () => {
             className="mt-[26px] flex animate-[storyfade_0.7s_ease-out_both] flex-col gap-[14px] sm:mt-[32px] sm:flex-row sm:items-center sm:gap-[24px]"
           >
             <Link
-              to="/services-request"
+              to="/apply/get-services"
               className="flex h-[48px] w-full items-center justify-center rounded-2xl bg-amber-500 px-[24px] text-[16px] font-bold text-[#0a0a23] transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400 hover:shadow-[0_14px_34px_rgba(245,158,11,0.4)] sm:h-[56px] sm:w-auto sm:px-[35px] sm:text-[19px]"
             >
               Launch Your Store

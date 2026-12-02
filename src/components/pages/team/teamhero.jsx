@@ -68,7 +68,7 @@ const TeamHero = () => {
           </div>
 
           <Link
-            to="/apply/job"
+            to="/apply/careers"
             className="mt-9 inline-flex h-[43px] lg:mt-[55px] items-center gap-[10px] rounded-[14px] border border-transparent bg-amber-500 pl-[23px] pr-[26px] text-[18px] font-bold text-[#0a0a23] transition-all duration-300 hover:scale-[1.03] hover:border-white/15 hover:bg-[#050520] hover:text-white"
           >
             Start Collaborating

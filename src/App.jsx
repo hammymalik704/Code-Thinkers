@@ -20,20 +20,17 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<About />} />
-        {/* <Route path="/services" element={<Navigate to="/services/software" replace />} /> */}
+        <Route path="/services" element={<Navigate to="/services/software" replace />} />
         <Route path="/services/:slug" element={<ServicePage />} />
         <Route path="/projects" element={<Projects />} />
-        <Route path="/apply" element={<Apply />} />
-        <Route path="/apply/:slug" element={<Apply />} />
-        <Route path="/apply/job" element={<Apply />} />
-        <Route path="/apply" element={<Apply />} />
-        <Route path="/apply/:slug" element={<Apply />} />
+        <Route path="/apply" element={<Navigate to="/apply/project-training" replace />} />
         <Route path="/apply/get-services" element={<ServicesRequest />} />
-        <Route path="/services-request" element={<ServicesRequest />} />
+        <Route path="/apply/:slug" element={<Apply />} />
+        <Route path="/services-request" element={<Navigate to="/apply/get-services" replace />} />
         <Route path="/team" element={<Team />} />
-        <Route path="/blog" element={<Blog />} />
+        <Route path="/blogs" element={<Blog />} />
+        <Route path="/blog" element={<Navigate to="/blogs" replace />} />
         <Route path="/contact" element={<ContactUs />} />
-        <Route path="*" element={<Navigate to="/" replace />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
       <Footer />

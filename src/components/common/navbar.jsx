@@ -11,7 +11,7 @@ const links = [
   { label: "Projects", to: "/projects" },
   { label: "Apply", to: "/apply", menu: "apply" },
   { label: "Team", to: "/team" },
-  { label: "Blogs", to: "/blog" },
+  { label: "Blogs", to: "/blogs" },
   { label: "Contact Us", to: "/contact" },
 ];
 
@@ -111,7 +111,7 @@ const Navbar = () => {
     <div className="px-[24px] py-[44px] xl:px-[37px]">
       <p className="text-[14px] font-bold tracking-[0.25em] text-slate-400">SPOTLIGHT</p>
       <Link
-        to="/blog"
+        to="/blogs"
         onClick={closeAll}
         className="group relative mt-[22px] block h-[420px] overflow-hidden rounded-[28px] bg-[#0b0b2d] xl:h-[460px]"
       >

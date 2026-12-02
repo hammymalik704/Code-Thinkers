@@ -73,7 +73,7 @@ const WebStack = () => {
 
             <div className="flex flex-col items-stretch gap-[14px] lg:items-center">
               <Link
-                to="/services-request"
+                to="/apply/get-services"
                 className="flex h-[48px] items-center justify-center rounded-full bg-[#05051a] px-[28px] text-[16px] font-bold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#15153a] hover:shadow-[0_14px_34px_rgba(5,5,26,0.3)] sm:h-[52px] sm:text-[18px] lg:w-[240px]"
               >
                 Start Your Project

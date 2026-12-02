@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { FiFileText, FiAward, FiBookOpen } from "react-icons/fi";
+import { FiFileText, FiAward } from "react-icons/fi";
 import { LuGraduationCap } from "react-icons/lu";
 
 const positions = [

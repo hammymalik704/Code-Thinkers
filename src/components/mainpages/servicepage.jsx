@@ -7,6 +7,7 @@ import Shopify from "./shopify";
 import Ebay from "./ebay";
 import Blockchain from "./blockchain";
 import Gaming from "./gaming";
+import NotFound from "./notfound";
 
 const pages = {
   software: Software,
@@ -20,6 +21,8 @@ const pages = {
   "ai-automation": Gaming,
 };
 
+const comingSoon = ["data-analytics", "ui-ux", "digital-marketing", "graphic-design", "cyber-security", "it-support"];
+
 const titleFromSlug = (slug = "") =>
   slug
     .split("-")
@@ -31,6 +34,8 @@ const ServicePage = () => {
   const Page = pages[slug];
 
   if (Page) return <Page />;
+
+  if (!comingSoon.includes(slug)) return <NotFound />;
 
   return (
     <section className="flex min-h-screen items-center justify-center bg-[#070720] px-5 pt-[90px] text-center">

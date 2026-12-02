@@ -65,7 +65,7 @@ const ProjectTrainingHero = () => {
             className="mt-[36px] animate-[storyfade_0.7s_ease-out_both]"
           >
             <Link
-              to="/services-request"
+              to="/apply/get-services"
               className="inline-flex h-[48px] items-center justify-center gap-[12px] rounded-2xl bg-amber-500 px-[30px] text-[16px] font-bold text-[#0a0a23] shadow-[0_10px_28px_rgba(245,158,11,0.3)] transition-all duration-300 hover:-translate-y-1 hover:bg-amber-400 hover:shadow-[0_16px_36px_rgba(245,158,11,0.45)] sm:h-[54px] sm:text-[18px]"
             >
               Get Started Today
